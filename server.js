@@ -12,7 +12,7 @@ app.use(exercise2);
 app.use(exercise3);
 app.use(exercise4);
 
-const PORT = process.env.PORT || 10000;
+const PORT = process.env.PORT || 80;
 
 app.listen(PORT, () => {
     console.log(`Server running on ${PORT}`);
